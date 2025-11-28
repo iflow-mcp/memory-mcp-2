@@ -11,11 +11,16 @@ let collection: Collection<Memory>;
 
 export async function connect() {
   if (client && db && collection) return;
-  client = new MongoClient(MONGODB_URI);
-  await client.connect();
-  db = client.db(DATABASE_NAME);
-  collection = db.collection(COLLECTION_NAME);
-  return collection;
+  try {
+    client = new MongoClient(MONGODB_URI);
+    await client.connect();
+    db = client.db(DATABASE_NAME);
+    collection = db.collection(COLLECTION_NAME);
+    return collection;
+  } catch (error) {
+    console.error('MongoDB connection failed:', error);
+    throw new Error('MongoDB connection failed. Please ensure MongoDB is running.');
+  }
 }
 
 export async function saveMemories(

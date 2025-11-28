@@ -1,5 +1,5 @@
 {
-  "name": "@jamesanz/memory-mcp",
+  "name": "@iflow-mcp/memory-mcp-2",
   "version": "1.0.2",
   "type": "module",
   "bin": {
@@ -9,8 +9,7 @@
   "scripts": {
     "build": "tsc && chmod 755 build/index.js build/cli.js",
     "start": "node build/index.js",
-    "cli": "node build/cli.js",
-    "postinstall": "node build/setup-claude-config.js"
+    "cli": "node build/cli.js"
   },
   "files": [
     "build",
@@ -34,11 +33,11 @@
   "description": "MCP server for logging and retrieving memories with context window caching and shared memories",
   "repository": {
     "type": "git",
-    "url": "https://github.com/JamesANZ/memory-mcp.git"
+    "url": "https://github.com/iflow-mcp/memory-mcp-2.git"
   },
-  "homepage": "https://github.com/JamesANZ/memory-mcp#readme",
+  "homepage": "https://github.com/iflow-mcp/memory-mcp-2#readme",
   "bugs": {
-    "url": "https://github.com/JamesANZ/memory-mcp/issues"
+    "url": "https://github.com/iflow-mcp/memory-mcp-2/issues"
   },
   "engines": {
     "node": ">=18.0.0"
